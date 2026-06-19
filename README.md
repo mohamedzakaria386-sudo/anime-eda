@@ -1,7 +1,7 @@
 ## 🚀 Open in Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1_SB0wFkmBYBq2X1GJ9yprqyBziv3tAOA?usp=sharing)
-# Anime EDA Project
+# Python Anime EDA Project
 
 ## About
 Exploratory Data Analysis on 12,294 anime records.
